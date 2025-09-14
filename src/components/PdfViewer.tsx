@@ -26,10 +26,11 @@ const PdfViewer: React.FC<PdfViewerProps> = ({ file }) => {
     <div className="pdf-viewer w-full h-full">
       {/* iframe for pdf img */}
       <iframe 
-        src={previewUrl}
-        title="PDF Preview"
-        style={{ width: "100%", height: "100%", border: "none" }}
-      />
+  src={previewUrl ?? undefined}
+  title="PDF Preview"
+  style={{ width: "100%", height: "100%", border: "none" }}
+/>
+
     </div>
   );
 };
